@@ -1,0 +1,66 @@
+# ----------------------
+# Python cache files
+# ----------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ----------------------
+# Virtual environment
+# ----------------------
+venv/
+.env/
+ENV/
+env/
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+
+# ----------------------
+# VS Code settings
+# ----------------------
+.vscode/
+
+# ----------------------
+# System files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Logs
+# ----------------------
+*.log
+
+# ----------------------
+# Build / distribution
+# ----------------------
+build/
+dist/
+*.egg-info/
+
+# ----------------------
+# Jupyter Notebook checkpoints
+# ----------------------
+.ipynb_checkpoints/
+
+# ----------------------
+# Audio / Media (optional)
+# ----------------------
+*.mp3
+*.wav
+*.mp4
+
+# ----------------------
+# Ollama models (optional large files)
+# ----------------------
+*.bin
+*.gguf
+
+# ----------------------
+# Temporary files
+# ----------------------
+*.tmp
+*.temp
